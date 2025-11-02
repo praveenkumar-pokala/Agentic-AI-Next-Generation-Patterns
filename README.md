@@ -1,4 +1,4 @@
-# Agentic AI — Next-Generation Patterns
+# Agentic AI — Next-Generation Patterns (Under Development)
 
 This repository is the "Volume II" of your Agentic AI architecture library.
 
